@@ -11,6 +11,8 @@ change public APIs; each entry says how.
 
 - CI also runs on Ruby 4.1. The development lock moves to nokogiri 1.20.0,
   the first release whose native gems install on 4.1 (EBA-21165).
+- Development lock only: current minor and patch gem releases, Puma 8.2.1
+  among them (EBA-21165).
 
 ### Security
 
