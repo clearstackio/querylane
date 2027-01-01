@@ -7,12 +7,17 @@ change public APIs; each entry says how.
 
 ## [Unreleased]
 
+### Changed
+
+- CI also runs on Ruby 4.1. The development lock moves to nokogiri 1.20.0,
+  the first release whose native gems install on 4.1 (EBA-21165).
+
 ### Security
 
 - Development pins only (no runtime change): Ruby 3.3.14, the 3.3 security
   release for the Regexp/String advisories; Puma 8.0.4 for the dummy app
   (GHSA-4v6q-hvv7-49h9); Node 22.23.5 instead of the floating `22`.
-- CI pins `ruby/setup-ruby` v1.342.0 and `rubygems/release-gem` v1.4.2
+- CI pins `ruby/setup-ruby` v1.353.0 and `rubygems/release-gem` v1.4.2
   (EBA-20638).
 
 ## [0.3.0] - 2026-11-11
