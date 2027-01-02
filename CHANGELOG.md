@@ -7,6 +7,8 @@ change public APIs; each entry says how.
 
 ## [Unreleased]
 
+## [0.3.1] - 2027-01-02
+
 ### Changed
 
 - CI also runs on Ruby 4.1. The development lock moves to nokogiri 1.20.0,
@@ -184,7 +186,8 @@ The first release.
 - `search.querylane` and `saved_search_failed.querylane` instrumentation, without
   query text. The query parameter and `compose` are filtered from logs.
 
-[Unreleased]: https://github.com/clearstackio/querylane/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/clearstackio/querylane/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/clearstackio/querylane/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/clearstackio/querylane/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/clearstackio/querylane/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/clearstackio/querylane/releases/tag/v0.1.0
